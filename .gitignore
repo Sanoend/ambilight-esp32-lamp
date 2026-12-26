@@ -1,0 +1,8 @@
+# local private configuration (Wi-Fi credentials, TV address)
+src/config.h
+
+# PlatformIO build artifacts and local backups
+.pio/
+backup/
+*.bin
+.vscode/
